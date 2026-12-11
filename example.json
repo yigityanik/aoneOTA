@@ -1,0 +1,14 @@
+{
+  "response": [
+    {
+      "version": "R.9PR.1211.A-s",
+      "datetime": 1765411200,
+      "filename": "aone-R.9PR.1211.A-s-GM9PRO_sprout-ota.zip",
+      "url": "https://github.com/yigityanik/aoneOTA/releases/download/R.9PR.1211.A-s/aone-R.9PR.1211.A-s-GM9PRO_sprout-ota.zip",
+      "size": 1331691520,
+      "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+      "security_patch": "2026-12-01",
+      "changelog": "Aralık 2026 güvenlik yaması eklendi. Kamera daha hızlı açılıyor."
+    }
+  ]
+}
