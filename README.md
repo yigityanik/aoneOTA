@@ -43,9 +43,11 @@ An empty `response` means no update.
 
 ## Releasing
 
-1. Upload the OTA zip as a release asset.
-2. `./add.sh out/…-ota.zip <asset url> 2026-12-01 "Değişiklik notları"`
-   reads device, version and datetime from the zip's metadata and writes `<device>.json`.
+1. Upload the OTA zip as an asset of a release tagged with the version, e.g. `R.9PR.1220.A-s`.
+2. `./add.sh out/…-release.zip R.9PR.1220.A-s "Değişiklik notları"`
+   reads device, datetime and security patch from the zip's metadata, points `url` at the
+   release asset (override with `URL=…`) and writes `<device>.json`. The version is the Android One
+   Experience version (`androidone.experience.device.version`), not the build incremental.
 3. Commit and push. Devices pick it up on the next check.
 
 `example.json` shows a filled-in entry.
