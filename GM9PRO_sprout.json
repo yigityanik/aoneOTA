@@ -1,3 +1,14 @@
 {
-  "response": []
+  "response": [
+    {
+      "version": "R.9PR.1214.A-s",
+      "datetime": 1797209311,
+      "filename": "androidone_GM9PRO_sprout-R.9PR.1214-release.zip",
+      "url": "https://github.com/yigityanik/aoneOTA/releases/download/R.9PR.1214.A-s/androidone_GM9PRO_sprout-R.9PR.1214-release.zip",
+      "size": 1322761603,
+      "sha256": "e5f15c98cf4b87cbdf9efa94488133a3ef1fd480d750b36c67d77999a1d8aad6",
+      "security_patch": "2024-02-05",
+      "changelog": "Test for GM 9 Pro"
+    }
+  ]
 }
