@@ -1,14 +1,14 @@
 {
   "response": [
     {
-      "version": "R.9PR.1214.A-s",
-      "datetime": 1797209311,
-      "filename": "androidone_GM9PRO_sprout-R.9PR.1214-release.zip",
-      "url": "https://github.com/yigityanik/aoneOTA/releases/download/R.9PR.1214.A-s/androidone_GM9PRO_sprout-R.9PR.1214-release.zip",
-      "size": 1322761603,
-      "sha256": "e5f15c98cf4b87cbdf9efa94488133a3ef1fd480d750b36c67d77999a1d8aad6",
-      "security_patch": "2024-02-05",
-      "changelog": "Test for GM 9 Pro"
+      "version": "R.9PR.1215.B-s",
+      "datetime": 1797297984,
+      "filename": "androidone_GM9PRO_sprout-R.9PR.1215-release.zip",
+      "url": "https://github.com/yigityanik/aoneOTA/releases/download/R.9PR.1215.B-s/androidone_GM9PRO_sprout-R.9PR.1215-release.zip",
+      "size": 1322736062,
+      "sha256": "efc227074a52e436d3d0d6fadf3761b06ea2f2aa0be657e3108ecfd957ab8f41",
+      "security_patch": "2026-09-05",
+      "changelog": "- Zil sesi seçiminde yaşanan sorun giderildi\n- İlk kurulum sonrasında video kaydında yaşanan takılmalar çözüldü\n- Parlaklık ayarında yaşanan orantısız artış düzeltildi\n- Otomatik parlaklık iyileştirildi\n- Apatch kurulumunda yaşanan kernel panic düzeltildi\n\nNOT : Video kaydı sorununun giderilip giderilmediğini anlamak için lütfen test ediniz.\n\nG-eymen | CanseX"
     }
   ]
 }
