@@ -1,0 +1,14 @@
+{
+  "response": [
+    {
+      "version": "R.9PR.1220.E-d",
+      "datetime": 1797799770,
+      "filename": "androidone_GM9PRO_d_sprout-R.9PR.1220-release.zip",
+      "url": "https://github.com/yigityanik/aoneOTA/releases/download/R.9PR.1220.E-d/androidone_GM9PRO_d_sprout-R.9PR.1220-release.zip",
+      "size": 1324045862,
+      "sha256": "517e277447268e4a19e1b3b079b59b8ec081c11a2fe3f51aff9a1f2753861f9b",
+      "security_patch": "2026-09-05",
+      "changelog": "Herkese açık ilk OTA"
+    }
+  ]
+}
